@@ -4,8 +4,11 @@ Bozza del 16/12/2026, aggiornata con le risposte del titolare. Le righe **[DA CO
 
 ## 1. In breve
 
-- **Nome di lavoro:** GENNAIO NON LO PAGHI. MA CONTA. (variante ironica: GENNAIO OFFRE LA CASA)
-- **Frase guida:** Gennaio non lo paghi, ma conta eccome: è il mese in cui parti.
+- **Nome della campagna (scelto dal titolare):** INIZI A GENNAIO, PAGHI DA FEBBRAIO.
+- **Frasi di supporto per i reel:** "Gennaio non lo paghi. Ma conta." / "Gennaio offre la casa."
+- **Stile:** messaggio semplice e diretto nelle sponsorizzate; la qualità
+  delle riprese resta alta (il Calendario dell'Avvento, curato, è stato il
+  nostro reel migliore, 4,4x). Mai nominare né prendere in giro i concorrenti.
 - **Da evitare:** "Gennaio non conta" da solo. Si può leggere come "tanto vale
   aspettare febbraio".
 - **Offerta (non cambia):** abbonamento annuale (12 mesi) a 24,90 €/mese, più
