@@ -98,3 +98,53 @@ Obiettivo delle sponsorizzate: "Messaggi" con la parola INFO. Età 28–55, 10 k
 - [ ] Il messaggio pronto da mandare a chi scrive INFO
 - [ ] La scheda Google Maps aggiornata
 - [ ] Gli script dei reel 1, 3, 5, 8 e 11 (da scrivere con `/ig-reel`)
+
+---
+
+## Non solo reel: tutti i canali di gennaio
+
+| Canale | Cosa | Quando |
+|---|---|---|
+| Post in griglia (immagine fissa) | 1 a settimana: la copertina della campagna (titolo + 24,90 € + "inizi a gennaio, paghi da febbraio") da fissare in alto nel profilo; poi Dario con la pinza; il Queenax; il ring | lun 4, lun 11, lun 18, lun 25 |
+| Caroselli | 2 (post 2 e 10 del calendario) | sab 9, ven 22 |
+| Storie | ogni giorno, schema fisso per giorno della settimana (sopra) | ogni giorno |
+| Storia in evidenza "GENNAIO" | offerta, plicometria, orari, domande frequenti, come iscriversi | dal 4 gen |
+| Bio del profilo | riga: "Gennaio è nostro. Inizi ora, paghi da febbraio 👇" + link WhatsApp | dal 4 gen |
+| WhatsApp | messaggio a contatti vecchi, ex iscritti e chi ha chiesto info a dicembre | lun 4 e lun 18 |
+| Google Maps | scheda aggiornata + 1 post Google a settimana con l'offerta; chiedere recensione a ogni nuovo iscritto | dal 4 gen |
+| Facebook | stessi post e storie di Instagram (pubblicazione collegata) | sempre |
+| In palestra | locandina all'ingresso e alla reception; "porta un amico" per chi è già iscritto | dal 4 gen |
+| Reception | messaggio pronto per chi scrive INFO + domanda "come ci hai conosciuto?" | dal 4 gen |
+
+## Sponsorizzate: creatività dedicate, non i reel lunghi
+
+Le sponsorizzate sono **una campagna sola** con **più creatività** dentro.
+Meta le prova tutte e spinge da sola quelle che fanno più messaggi.
+
+**Regole per tutte le creatività**
+- Durata: immagine fissa, oppure video in movimento da **6–10 secondi** (massimo 15).
+- Il titolo si legge nel primo secondo, senza audio.
+- Ci sono sempre: logo Nova, "IL PRIMO MESE È NOSTRO", "Inizi a gennaio, paghi da febbraio", "24,90 €/mese", "Scrivici INFO".
+- Due formati per ogni creatività: **9:16** (storie e reel) e **4:5** (feed). Testo dentro la zona sicura (niente scritte nel 15% alto e basso del 9:16).
+- Testi modificabili: si fa un solo modello grafico e si cambia solo la frase grande.
+
+**Il set di partenza (7 gennaio): 6 creatività**
+
+| # | Tipo | Frase grande | Immagine |
+|---|---|---|---|
+| A1 | Grafica fissa | IL PRIMO MESE È NOSTRO. I PROSSIMI 12 SONO TUOI. | sala Nova, luci accese |
+| A2 | Grafica fissa | INIZI A GENNAIO, PAGHI DA FEBBRAIO. | logo grande + 24,90 € |
+| A3 | Grafica in movimento 6–8 s | Gennaio: lo paghiamo noi. → Plicometria + scheda + trainer incluso | sala → pinza → app |
+| A4 | Grafica in movimento 6–8 s | DOPO IL LAVORO SEI STANCO? → Apriamo alle 6:30. | luci che si accendono |
+| A5 | Clip vera 8–10 s | Dario in camera: "Il primo mese è nostro. I prossimi 12 sono tuoi." | tagliata dalle riprese del 7 |
+| A6 | Grafica in movimento 6–8 s | IL TRAINER È INCLUSO. Non sei un numero. | Dario + cliente |
+
+**Testi dell'annuncio (Meta ne prova 3 per tipo):**
+- Testo principale: (1) "Un annuale è di 12 mesi. Il tredicesimo te lo regaliamo: inizi a gennaio, paghi da febbraio. Scrivici INFO." (2) "Plicometria, scheda in app e trainer incluso. Gennaio è nostro. Scrivici INFO." (3) "Apriamo alle 6:30. Prima del lavoro ce la fai. 24,90 €/mese, gennaio in regalo."
+- Titolo: (1) "Il primo mese è nostro" (2) "Inizi a gennaio, paghi da febbraio" (3) "Trainer incluso, 24,90 €/mese"
+- Pulsante: "Invia messaggio" (WhatsApp o Instagram).
+
+**Rotazione**
+- Ogni lunedì (11, 18, 25) si guardano i risultati: si spengono le 2 che costano di più per messaggio e si mettono 2 nuove con lo stesso modello e una frase diversa.
+- Frasi di riserva: "GENNAIO OFFRE LA CASA." / "LE SCUSE NON SONO INCLUSE." / "HAI 40 ANNI E NON HAI MAI TIRATO UN PUGNO?" (boxe, a parte) / "QUESTA DA ALTRE PARTI NON LA TROVI." (Queenax)
+- Nota dalla ricerca: nei profili le grafiche vanno peggio delle persone vere. Per questo nel set c'è almeno una clip vera (A5). Se batte le grafiche, la settimana dopo se ne aggiungono altre.
