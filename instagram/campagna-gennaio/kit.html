@@ -71,6 +71,33 @@ body{background:#333}
 .foto .tx,.foto .bar,.grafica .tx,.grafica .big,.numero .cen{position:absolute;z-index:3}
 .numero .ph{z-index:0}
 .numero .big .n{padding-right:.06em}
+
+/* ===== CONFRONTO NERO / BIANCO / MIX ===== */
+.tema-nero{background:radial-gradient(ellipse 80% 55% at 50% 30%,#262626 0%,#111 50%,#050505 100%)}
+.tema-nero.foto::before{content:"";position:absolute;left:0;right:0;top:var(--h);bottom:0;background:radial-gradient(ellipse 90% 60% at 30% 0%,#242424 0%,#0E0E0E 55%,#050505 100%)}
+.tema-nero.grafica .big,.tema-mix.grafica .big{-webkit-text-stroke:5px rgba(255,255,255,.6)}
+/* bianco */
+.tema-bianco{background:radial-gradient(ellipse 90% 70% at 50% 35%,#FFFFFF 0%,#F3F3F1 55%,#DCDCD8 100%);color:#0A0A0A}
+.tema-bianco .kick{color:#6B6B6B}
+.tema-bianco .sub{color:#333}
+.tema-bianco .off .cta{border-color:#0A0A0A}
+.tema-bianco.grafica .big{-webkit-text-stroke:5px rgba(10,10,10,.75)}
+.tema-bianco.foto .ph{left:var(--m);right:var(--m);top:var(--m);height:calc(var(--h) - var(--m));box-shadow:0 30px 60px rgba(0,0,0,.28),0 6px 14px rgba(0,0,0,.18)}
+.tema-bianco.s916.foto .ph{top:200px;height:calc(var(--h) - 200px)}
+.tema-bianco.foto .bar{left:var(--m)}
+.tema-bianco .glow{opacity:.55}
+/* mix: sopra nero come il soffitto, sotto bianco come le pareti */
+.tema-mix{background:radial-gradient(ellipse 90% 60% at 50% 85%,#FFFFFF 0%,#F1F1EF 55%,#DEDEDA 100%);color:#0A0A0A}
+.tema-mix .kick{color:#6B6B6B}
+.tema-mix .off .cta{border-color:#0A0A0A}
+.tema-mix.foto::before{content:"";position:absolute;left:0;right:0;top:var(--h);bottom:0;background:radial-gradient(ellipse 90% 70% at 30% 0%,#FFFFFF 0%,#F1F1EF 55%,#DEDEDA 100%)}
+.tema-mix.grafica::before{content:"";position:absolute;left:0;right:0;top:0;height:var(--seam,50%);z-index:0;background:radial-gradient(ellipse 80% 70% at 50% 55%,#262626 0%,#111 50%,#050505 100%)}
+.tema-mix.grafica::after{}
+.tema-mix.grafica .tx{color:#0A0A0A}
+.tema-mix.grafica .bar{position:absolute;left:0;top:0;transform:translateY(-50%)}
+.glow{position:absolute;z-index:2;width:var(--gs,640px);height:var(--gs,640px);border-radius:50%;transform:translate(-50%,-50%);pointer-events:none;
+ background:radial-gradient(circle,rgba(255,120,120,.55) 0%,rgba(227,6,19,.55) 12%,rgba(227,6,19,.22) 34%,rgba(227,6,19,.06) 55%,rgba(227,6,19,0) 70%)}
+.tema-nero .logo,.tema-mix.grafica .logo{filter:drop-shadow(0 3px 6px rgba(0,0,0,.8))}
 </style></head><body>
 <div id="f"></div>
 <script>
@@ -79,16 +106,21 @@ const f=document.getElementById('f');
 f.className='f '+(c.formato==='45'?'s45':'s916')+' '+c.layout+(c.tema?' tema-'+c.tema:'');
 const off=`<div class="off"><div class="p">${c.offerta||'Inizi a gennaio, paghi da febbraio.'}<br><b>24,90 €/mese</b></div><div class="cta">Scrivici <i>INFO</i></div></div>`;
 const tit=`<div class="kick">${c.kicker||'Gennaio 2027'}</div><div class="tit">${c.titolo}${c.light?`<span>${c.light}</span>`:''}</div>${c.sub?`<div class="sub">${c.sub}</div>`:''}`;
-let h='<img class="logo" src="logo-bianco.png">';
+const logoNero=(c.tema==='bianco')||(c.tema==='mix'&&c.layout==='foto');
+let h=`<img class="logo" src="${logoNero?'logo-nero.png':'logo-bianco.png'}">`;
 if(c.layout==='foto') h+=`<div class="ph" style="background-image:url(foto/${c.foto});background-position:${c.pos||'center'}"></div><div class="bar"></div><div class="tx">${tit}</div>`;
 if(c.layout==='numero') h+=`<div class="ph" style="background-image:url(foto/${c.foto});background-position:${c.pos||'center'}"></div><div class="cen"><div class="big"><span class="n">${c.numero}</span>${c.rosso?`<sup>${c.rosso}</sup>`:''}</div><div class="tit">${c.titolo}</div>${c.sub?`<div class="sub">${c.sub}</div>`:''}</div>`;
 if(c.layout==='grafica') h+=`<div class="big"><span class="n">${c.numero||''}</span></div><div class="tx"><div class="bar"></div>${tit}${c.prezzo?`<div class="price">${c.prezzo}</div>`:''}</div>`;
 if(c.tema==='supernova') h+='<div class="glow"></div><div class="flare"></div>';
+if(['nero','bianco','mix'].includes(c.tema)&&c.layout!=='foto') h+='<div class="glow"></div>';
 f.innerHTML=h+(c.noOff?'':off);
 document.fonts.ready.then(()=>{
  const n=f.querySelector('.big .n');
  if(n&&c.layout==='grafica'){const W=f.clientWidth-160;let fs=parseFloat(getComputedStyle(n.parentNode).fontSize);
    const w=n.getBoundingClientRect().width;fs=Math.min(fs*W/w, f.clientHeight>1500?520:440);n.parentNode.style.fontSize=fs+'px';}
+ if(c.tema==='mix'&&c.layout==='grafica'){const T=f.querySelector('.tx').getBoundingClientRect(),F0=f.getBoundingClientRect();const seam=T.top-F0.top-70;f.style.setProperty('--seam',seam+'px');const b=f.querySelector('.tx .bar');b.style.top=(-70)+'px';b.style.marginBottom='0';}
+ if(['nero','bianco','mix'].includes(c.tema)){if(c.layout==='foto')return;const g=f.querySelector('.glow'),F=f.getBoundingClientRect(),B=n.getBoundingClientRect();
+   g.style.left=(B.left+B.width/2-F.left)+'px';g.style.top=(B.top+B.height/2-F.top)+'px';g.style.setProperty('--gs',Math.max(B.width,B.height)*1.1+'px');return;}
  if(c.tema!=='supernova')return;
  const g=f.querySelector('.glow'),F=f.getBoundingClientRect();let x,y,sz;
  if(c.layout==='foto'){const L=f.querySelector('.logo').getBoundingClientRect();x=L.left+L.width*.177;y=L.top+L.height*.2;sz=520;}
