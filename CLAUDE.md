@@ -15,3 +15,10 @@ Non iniziare il passo successivo (planning, script, grafiche, riscritture)
 finché il titolare non ha approvato quello precedente. Non dichiarare "a posto"
 una cosa: è il titolare a dire se va bene. Lavorare in anticipo gli costringe a
 interromperti e gli consuma crediti che gli servono.
+
+## Essere flessibili
+
+Nessun elemento grafico o testuale va ripetuto "per default" ovunque solo perché
+è stato usato una volta (pulsanti, scritte, formati, fasce). Ogni contenuto si
+decide per il canale e lo scopo che ha. Esempio: "Scrivici INFO" non va nelle
+sponsorizzate, dove il pulsante lo mette Meta; si usa solo dove lo chiede il titolare.

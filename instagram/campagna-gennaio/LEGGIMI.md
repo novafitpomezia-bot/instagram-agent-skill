@@ -6,7 +6,8 @@ Un solo stile per tutto il mese. Si cambiano la foto e le frasi, non il layout.
 - **Colori:** fondo nero `#0A0A0A`, testo bianco, grigio `#A6A6A6` per la riga piccola sopra il titolo. Il rosso Nova `#E30613` compare **una volta sola** per creatività: la barretta, il "+1" o il "€".
 - **Font:** Montserrat. Il titolo ha una riga in grassetto (800) e una sottile (300). La riga sopra il titolo è piccola, in maiuscolo e spaziata ("GENNAIO 2027").
 - **Foto:** sempre vere, della palestra, in **bianco e nero**, rilavorate in modo da togliere il giallo, alzare il contrasto e renderle più nitide. Le versioni a colori rilavorate sono in `foto/*-colore.jpg`.
-- **In fondo, sempre uguale:** "Inizi a gennaio, paghi da febbraio. / 24,90 €/mese" più il pulsante "Scrivici INFO".
+- **In fondo:** "Inizi a gennaio, paghi da febbraio. / 24,90 €/mese".
+- **Il pulsante NON c'è di default.** Nelle sponsorizzate il pulsante lo mette Meta ("Scopri di più", "Ulteriori informazioni"…) e con il modulo contatti nessuno deve scrivere INFO: una scritta nella grafica verrebbe contraddetta. Si aggiunge solo quando lo chiede il titolare (per esempio nelle storie: "Scrivici INFO"), con il campo `cta` nel JSON.
 - **Logo:** bianco, sempre presente.
 - **Zone sicure 9:16:** niente testo nei 300 px in alto e nei 400 px in basso.
 
