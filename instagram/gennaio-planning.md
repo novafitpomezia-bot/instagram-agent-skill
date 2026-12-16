@@ -1,6 +1,6 @@
 # Planning gennaio 2027: contenuti e riprese
 
-Campagna: **INIZI A GENNAIO, PAGHI DA FEBBRAIO.** (vedi `gennaio.md`)
+Campagna: **IL PRIMO MESE È NOSTRO. I PROSSIMI 12 SONO TUOI.** Sotto: *Inizi a gennaio, paghi da febbraio.* (vedi `gennaio.md`)
 Dall'1 al 6 gennaio si usano i contenuti già pronti. Questo planning parte
 dal 7 gennaio, il primo giorno in cui Dario e Claudio sono disponibili.
 
@@ -14,7 +14,7 @@ nella ricerca, vedi `swipe.md`).
 
 | # | Giorno | Formato | Tipo | Titolo / hook | Chi c'è | Sponsorizzato |
 |---|---|---|---|---|---|---|
-| 1 | gio 7 | Reel | Offerta | "Un annuale è di 12 mesi, da che mondo è mondo." Dario fa la plicometria a un cliente e chiude con: *Inizi a gennaio, paghi da febbraio.* | Dario + cliente | ✅ dal 7 al 31 |
+| 1 | gio 7 | Reel | Offerta | "Un annuale è di 12 mesi, da che mondo è mondo." Dario fa la plicometria a un cliente e chiude con: *Il primo mese è nostro. I prossimi 12 sono tuoi.* Testo a schermo finale: inizi a gennaio, paghi da febbraio | Dario + cliente | ✅ dal 7 al 31 |
 | 2 | sab 9 | Carosello | Offerta | "Cosa c'è nel mese che non paghi": plicometria, scheda, piano in app, trainer incluso, 13 mesi | foto | — |
 | 3 | dom 10 | Reel | Scenetta | "Dopo il lavoro so' stanco." Un uomo elenca le scuse, Dario lo smonta: "Alle 6:30 so' aperto." | Dario + cliente | ✅ dal 10 |
 | 4 | lun 11 | Reel | Spiegazione | "La bilancia ti dice quanto pesi. Non di cosa." Dario spiega la plicometria in 30 secondi | Dario | — |

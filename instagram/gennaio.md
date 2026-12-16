@@ -4,7 +4,8 @@ Bozza del 16/12/2026, aggiornata con le risposte del titolare. Le righe **[DA CO
 
 ## 1. In breve
 
-- **Nome della campagna (scelto dal titolare):** INIZI A GENNAIO, PAGHI DA FEBBRAIO.
+- **Titolo della campagna (scelto dal titolare):** IL PRIMO MESE È NOSTRO. I PROSSIMI 12 SONO TUOI.
+- **Riga di spiegazione, sempre sotto il titolo e nel testo degli annunci:** Inizi a gennaio, paghi da febbraio.
 - **Frasi di supporto per i reel:** "Gennaio non lo paghi. Ma conta." / "Gennaio offre la casa."
 - **Stile:** messaggio semplice e diretto nelle sponsorizzate; la qualità
   delle riprese resta alta (il Calendario dell'Avvento, curato, è stato il
