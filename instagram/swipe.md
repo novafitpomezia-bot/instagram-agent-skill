@@ -86,3 +86,10 @@ su schemi che si ripetono in più profili, non sui singoli picchi.
 - Fanno una campagna molto aggressiva, sia di sponsorizzate sia di prezzo, e così costringono gli altri ad andargli dietro.
 - Le loro foto sono pulite, fatte probabilmente con un fotografo e luci giuste, e la figura si staglia sullo sfondo. È lo stile che vogliamo anche noi per le foto di gennaio.
 - Noi non li inseguiamo sul prezzo: puntiamo su trainer incluso, Queenax, ring e primo mese seguito.
+
+### Lo stile foto di MaxiFit (dagli screenshot del profilo)
+- **Lo scatto:** hanno usato una macchina vera o un fotografo. Lo sfondo è sfocato in modo naturale perché lo fa l'obiettivo, non perché la figura è ritagliata. La luce è morbida e frontale (softbox), i bianchi sono neutri e il contrasto è alto.
+- **Il set:** pareti e macchine rosse, magliette rosse con il logo. Il colore del brand è già dentro la foto. Inquadrano a mezzo busto o in primo piano, con poche cose intorno.
+- **La grafica:** maiuscolo condensato in corsivo, cornici rosse in diagonale, MAXIFIT gigante vuoto sullo sfondo, "150+" con il "+" rosso.
+- **Per noi:** le loro foto sono rosse e sature, le nostre in bianco e nero, quindi ci distinguiamo. Attenzione però a "12+1" con il +1 rosso e alle scritte giganti vuote: ricordano il loro "150+" e il loro MAXIFIT vuoto.
+- **Come scattare noi:** modalità ritratto con zoom 2x, persona a 2-3 m dallo sfondo, luce morbida davanti (pannello LED o finestra), magliette Nova, sfondo pulito.
