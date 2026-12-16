@@ -38,23 +38,57 @@ body{background:#333}
 .numero .tit{font-size:84px;margin-top:40px}.s45.numero .tit{font-size:64px;margin-top:26px}
 .numero .sub{margin-top:18px}
 /* ===== LAYOUT 3: SOLO GRAFICA ===== */
-.grafica .big{position:absolute;right:-60px;top:var(--gt);-webkit-text-stroke:4px #2B2B2B;font-size:var(--bs,620px)}
-.s916.grafica{--gt:420px}.s45.grafica{--gt:120px;--bs:520px}
+.grafica .big{position:absolute;left:0;right:0;text-align:center;top:var(--gt);-webkit-text-stroke:4px #2B2B2B;font-size:var(--bs,620px);letter-spacing:0}
+.s916.grafica{--gt:400px;--bs:470px}.s916.grafica .tx{bottom:calc(var(--bot) + 150px)}.s45.grafica{--gt:120px;--bs:520px}
 .grafica .tx{position:absolute;left:var(--m);right:var(--m);bottom:calc(var(--bot) + 190px)}
 .grafica .bar{margin-bottom:44px}
 .grafica .tit{font-size:104px}.s45.grafica .tit{font-size:84px}
 .grafica .price{font:800 64px Montserrat;margin-top:30px}.grafica .price small{font:300 34px Montserrat}
+
+/* ===== TEMI (sfumature) ===== */
+.f::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:4;opacity:.10;mix-blend-mode:overlay;
+ background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/></filter><rect width='200' height='200' filter='url(%23n)'/></svg>")}
+.tema-alba{background:linear-gradient(180deg,#050505 0%,#0A0A0A 40%,#24060A 78%,#3A0A0F 100%)}
+.tema-alba.foto .tx,.tema-alba.foto .bar{z-index:3}
+.tema-alba.foto::before{content:"";position:absolute;left:0;right:0;top:var(--h);bottom:0;background:linear-gradient(180deg,#0A0A0A 0%,#1C0508 70%,#3A0A0F 100%)}
+.tema-alba.numero .ph{filter:brightness(.42)}
+.tema-alba.numero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(58,10,15,.85) 100%)}
+.tema-supernova{background:radial-gradient(ellipse 70% 45% at 50% 42%,#3A3A3A 0%,#161616 45%,#050505 100%)}
+.tema-supernova.foto::before{content:"";position:absolute;left:0;right:0;top:var(--h);bottom:0;background:radial-gradient(ellipse 80% 60% at 20% 0%,#2E2E2E 0%,#0E0E0E 55%,#050505 100%)}
+.tema-supernova .glow{position:absolute;z-index:2;width:var(--gs,640px);height:var(--gs,640px);border-radius:50%;transform:translate(-50%,-50%);pointer-events:none;
+ background:radial-gradient(circle,rgba(255,120,120,.55) 0%,rgba(227,6,19,.55) 12%,rgba(227,6,19,.22) 34%,rgba(227,6,19,.06) 55%,rgba(227,6,19,0) 70%)}
+.tema-supernova.foto .logo{height:64px;top:calc(var(--h) + 60px)}
+.tema-supernova.s45.foto .logo{height:56px;top:calc(var(--h) + 46px)}
+.tema-supernova.grafica .big{-webkit-text-stroke:5px rgba(255,255,255,.6)}
+.tema-supernova.numero .ph{filter:brightness(.30)}
+.tema-supernova.numero::before{content:"";position:absolute;inset:0;z-index:1;background:radial-gradient(ellipse 60% 40% at 50% 30%,rgba(255,255,255,.10),rgba(0,0,0,0) 70%)}
+.tema-grafite{background:linear-gradient(155deg,#3A3A3A 0%,#1A1A1A 38%,#0A0A0A 75%)}
+.tema-grafite.foto::before{content:"";position:absolute;left:0;right:0;top:var(--h);bottom:0;background:linear-gradient(155deg,#2F2F2F 0%,#141414 45%,#0A0A0A 100%)}
+.tema-grafite .bar{box-shadow:0 0 40px 6px rgba(227,6,19,.55)}
+.foto .tx,.foto .bar,.grafica .tx,.grafica .big,.numero .cen{position:absolute;z-index:3}
+.numero .ph{z-index:0}
+.numero .big .n{padding-right:.06em}
 </style></head><body>
 <div id="f"></div>
 <script>
 const c=JSON.parse(decodeURIComponent(location.hash.slice(1)));
 const f=document.getElementById('f');
-f.className='f '+(c.formato==='45'?'s45':'s916')+' '+c.layout;
+f.className='f '+(c.formato==='45'?'s45':'s916')+' '+c.layout+(c.tema?' tema-'+c.tema:'');
 const off=`<div class="off"><div class="p">${c.offerta||'Inizi a gennaio, paghi da febbraio.'}<br><b>24,90 €/mese</b></div><div class="cta">Scrivici <i>INFO</i></div></div>`;
 const tit=`<div class="kick">${c.kicker||'Gennaio 2027'}</div><div class="tit">${c.titolo}${c.light?`<span>${c.light}</span>`:''}</div>${c.sub?`<div class="sub">${c.sub}</div>`:''}`;
 let h='<img class="logo" src="logo-bianco.png">';
 if(c.layout==='foto') h+=`<div class="ph" style="background-image:url(foto/${c.foto});background-position:${c.pos||'center'}"></div><div class="bar"></div><div class="tx">${tit}</div>`;
-if(c.layout==='numero') h+=`<div class="ph" style="background-image:url(foto/${c.foto});background-position:${c.pos||'center'}"></div><div class="cen"><div class="big">${c.numero}${c.rosso?`<sup>${c.rosso}</sup>`:''}</div><div class="tit">${c.titolo}</div>${c.sub?`<div class="sub">${c.sub}</div>`:''}</div>`;
-if(c.layout==='grafica') h+=`<div class="big">${c.numero||''}</div><div class="tx"><div class="bar"></div>${tit}${c.prezzo?`<div class="price">${c.prezzo}</div>`:''}</div>`;
+if(c.layout==='numero') h+=`<div class="ph" style="background-image:url(foto/${c.foto});background-position:${c.pos||'center'}"></div><div class="cen"><div class="big"><span class="n">${c.numero}</span>${c.rosso?`<sup>${c.rosso}</sup>`:''}</div><div class="tit">${c.titolo}</div>${c.sub?`<div class="sub">${c.sub}</div>`:''}</div>`;
+if(c.layout==='grafica') h+=`<div class="big"><span class="n">${c.numero||''}</span></div><div class="tx"><div class="bar"></div>${tit}${c.prezzo?`<div class="price">${c.prezzo}</div>`:''}</div>`;
+if(c.tema==='supernova') h+='<div class="glow"></div>';
 f.innerHTML=h+(c.noOff?'':off);
+document.fonts.ready.then(()=>{
+ const n=f.querySelector('.big .n');
+ if(n&&c.layout==='grafica'){const W=f.clientWidth-160;let fs=parseFloat(getComputedStyle(n.parentNode).fontSize);
+   const w=n.getBoundingClientRect().width;fs=Math.min(fs*W/w, f.clientHeight>1500?520:440);n.parentNode.style.fontSize=fs+'px';}
+ if(c.tema!=='supernova')return;
+ const g=f.querySelector('.glow'),F=f.getBoundingClientRect();let x,y,sz;
+ if(c.layout==='foto'){const L=f.querySelector('.logo').getBoundingClientRect();x=L.left+L.width*.177;y=L.top+L.height*.2;sz=520;}
+ else{const B=n.getBoundingClientRect();x=B.left+B.width/2;y=B.top+B.height/2;sz=Math.max(B.width,B.height)*1.1;}
+ g.style.left=(x-F.left)+'px';g.style.top=(y-F.top)+'px';g.style.setProperty('--gs',sz+'px');document.body.dataset.ok=1;});
 </script></body></html>

@@ -1,61 +1,59 @@
 [
  {
   "id": "A1",
+  "tema": "supernova",
   "layout": "foto",
-  "foto": "sala-led-bn.jpg",
-  "pos": "center 40%",
+  "foto": "dario-ambassador-scuro-bn.jpg",
+  "pos": "center 62%",
   "titolo": "Il primo mese è nostro.",
   "light": "I prossimi 12 sono tuoi."
  },
  {
   "id": "A2",
+  "tema": "supernova",
   "layout": "grafica",
-  "numero": "GEN",
-  "titolo": "Inizi a gennaio.",
-  "light": "Paghi da febbraio.",
-  "offerta": "Il 13° mese te lo regaliamo."
+  "numero": "0,00",
+  "kicker": "Lo scontrino di gennaio",
+  "titolo": "Plicometria. Scheda. Trainer.",
+  "light": "Totale: 0,00 €.",
+  "offerta": "Poi, da febbraio:"
  },
  {
   "id": "A3",
+  "tema": "supernova",
   "layout": "numero",
   "foto": "sala-led-bn.jpg",
   "pos": "center 30%",
-  "numero": "0",
-  "rosso": "€",
-  "titolo": "Gennaio lo paghiamo noi.",
-  "sub": "Plicometria · scheda in app · trainer incluso"
+  "numero": "12",
+  "rosso": "+1",
+  "titolo": "Mesi. Uno lo paghiamo noi."
  },
  {
   "id": "A4",
+  "tema": "supernova",
   "layout": "grafica",
-  "numero": "6:30",
-  "kicker": "Prima del lavoro",
-  "titolo": "Dopo il lavoro sei stanco?",
-  "light": "Apriamo alle 6:30."
+  "numero": "2027",
+  "kicker": "Niente buoni propositi",
+  "titolo": "Anno nuovo, stesso te.",
+  "light": "Basta che vieni martedì."
  },
  {
   "id": "A5-finale",
-  "layout": "numero",
-  "foto": "dario-panca-bn.jpg",
-  "pos": "center 40%",
-  "numero": "12",
-  "rosso": "+1",
-  "titolo": "Il primo mese è nostro."
+  "tema": "supernova",
+  "layout": "grafica",
+  "numero": "12+1",
+  "titolo": "Il primo mese è nostro.",
+  "light": "I prossimi 12 sono tuoi.",
+  "centro": true
  },
  {
   "id": "A6",
+  "tema": "supernova",
   "layout": "foto",
-  "foto": "dario-panca-bn.jpg",
-  "pos": "center 35%",
-  "titolo": "Il trainer è incluso.",
-  "light": "Non sei un numero."
- },
- {
-  "id": "T1-prova",
-  "layout": "foto",
-  "foto": "dario-ambassador-scuro-bn.jpg",
-  "pos": "center 62%",
-  "titolo": "Il trainer è incluso.",
-  "light": "Non sei un numero."
+  "foto": "dario-curl-bn.jpg",
+  "pos": "center 40%",
+  "kicker": "La scusa di gennaio",
+  "titolo": "«Da lunedì.»",
+  "light": "Lo dici da tre anni."
  }
 ]
