@@ -7,21 +7,21 @@ Compilato dagli screenshot del profilo (16/12/2026). Le righe con
 
 ## Chi siamo
 
-- **Nome:** Nova Fitness Club Pomezia
+- **Nome:** Nova Fitness Club
 - **Handle:** @novafitpome... [DA CONFERMARE: nome completo]
 - **Cosa facciamo, in una frase:** Palestra nuova a Pomezia (Via dei Castelli
   Romani 22) con sala pesi, fitness e pugilato, dove il trainer è sempre incluso.
 - **Bio attuale:** "La supernova nella galassia del fitness. Una struttura nuova
   con macchinari e trainers d'eccellenza. Fitness · Sala pesi · Pugilistica"
-- **A chi parliamo:** gente di Pomezia e dintorni che si allena o vuole
-  iniziare, e che in altre palestre si è sentita "un numero".
-  [DA CONFERMARE: età, uomini/donne, principianti o già allenati]
+- **A chi parliamo:** il cliente tipo è un uomo adulto che lavora e ha uno
+  stipendio, di Pomezia e dintorni, che in altre palestre si è sentito "un
+  numero". Sui social arriviamo anche a qualcuno più giovane, ma NON parliamo
+  al ragazzino da palestra in franchising low cost.
 - **Cosa vendiamo:** abbonamento con trainer incluso e scheda in app, "tutto
-  incluso". Prezzi visti nei post: da 29,90 €/mese (12 mesi, iscrizione
-  gratis, Black Week); 24,90 €/mese (Calendario dell'Avvento, dicembre in
-  regalo). Pugilato. [DA CONFERMARE: prezzo valido oggi, personal training a parte?]
-- **Persone che compaiono:** Dario Bernabeo, personal trainer. Un trainer con
-  barba grigia compare spesso a camera. [DA CONFERMARE: nomi e ruoli]
+  incluso". Offerta attuale: 24,90 €/mese. Corsi di boxe a parte, NON
+  inclusi nell'abbonamento.
+- **Persone:** Dario Bernabeo, il trainer (incluso nell'abbonamento).
+  Claudio Ravaioli, maestro federale di boxe (corsi a parte).
 - **Numeri del profilo (dic 2026):** 28 post, 580 follower, 53.851
   visualizzazioni negli ultimi 30 giorni.
 
@@ -46,7 +46,7 @@ Compilato dagli screenshot del profilo (16/12/2026). Le righe con
 - **Parole che usiamo:** trainer, incluso, tutto incluso, sala pesi, boxe,
   round, "non sei un numero", regalo, Nova, supernova/stella (gioco sul nome).
 - **Parole che non diremmo mai:** [DA CONFERMARE]
-- **Parolacce:** [DA CONFERMARE] (finora nessuna)
+- **Parolacce:** sì, ogni tanto e senza esagerare. È una palestra di Pomezia, non di lusso.
 - **Emoji nelle didascalie:** poche (la bio ne ha 3) [DA CONFERMARE]
 - **Volto in camera:** spesso. Trainer che parlano a camera, più riprese di
   allenamento e grafiche con testo grande.
@@ -91,7 +91,12 @@ ironico a camera.
 Le skill non inventano mai numeri. Finché qui non c'è niente, gli script
 avranno `{{il tuo numero}}`.
 
-- [DA CONFERMARE: risultati veri di clienti, iscritti, anni di esperienza dei trainer]
+- Macchinari di eccellenza, tra cui il Queenax: una struttura che in zona non ha nessuno.
+- Boxe con un maestro federale (Claudio Ravaioli).
+- Ring di dimensioni da competizione [DA CONFERMARE: misure esatte prima di
+  scrivere "olimpico"].
+- Anni di esperienza di Dario: {{numero di anni}} [DA CONFERMARE]
+- Risultati di clienti: nessuno ancora, non inventarli.
 
 ## La richiesta finale (CTA)
 
