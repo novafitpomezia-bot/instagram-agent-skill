@@ -1,67 +1,102 @@
-# voice.md
+# voice.md: Nova Fitness Club Pomezia
 
-Copy this to `~/.claude/instagram/voice.md` and fill it in. Every skill in the
-pack reads it. Ten minutes here is the difference between scripts you shoot and
-scripts you rewrite.
-
-If you would rather not fill it in by hand, send Claude three of your own reels
-or captions and say "write my voice.md from these". That works better than
-guessing at the answers.
-
-This file matters more on Instagram than anywhere else, because you have to say
-the words out loud. A line you would never say is not a draft, it is a retake.
+Compilato dagli screenshot del profilo (16/12/2026). Le righe con
+**[DA CONFERMARE]** sono deduzioni o mancano: chiedile, non inventarle.
 
 ---
 
-## Who I am
+## Chi siamo
 
-- **Name:**
-- **Handle:**
-- **What I do, in one sentence:**
-- **Who I am talking to:** (be specific: "photographers charging under $2,000",
-  not "creatives")
-- **What I sell:**
+- **Nome:** Nova Fitness Club Pomezia
+- **Handle:** @novafitpome... [DA CONFERMARE: nome completo]
+- **Cosa facciamo, in una frase:** Palestra nuova a Pomezia (Via dei Castelli
+  Romani 22) con sala pesi, fitness e pugilato, dove il trainer è sempre incluso.
+- **Bio attuale:** "La supernova nella galassia del fitness. Una struttura nuova
+  con macchinari e trainers d'eccellenza. Fitness · Sala pesi · Pugilistica"
+- **A chi parliamo:** gente di Pomezia e dintorni che si allena o vuole
+  iniziare, e che in altre palestre si è sentita "un numero".
+  [DA CONFERMARE: età, uomini/donne, principianti o già allenati]
+- **Cosa vendiamo:** abbonamento con trainer incluso e scheda in app, "tutto
+  incluso". Prezzi visti nei post: da 29,90 €/mese (12 mesi, iscrizione
+  gratis, Black Week); 24,90 €/mese (Calendario dell'Avvento, dicembre in
+  regalo). Pugilato. [DA CONFERMARE: prezzo valido oggi, personal training a parte?]
+- **Persone che compaiono:** Dario Bernabeo, personal trainer. Un trainer con
+  barba grigia compare spesso a camera. [DA CONFERMARE: nomi e ruoli]
+- **Numeri del profilo (dic 2026):** 28 post, 580 follower, 53.851
+  visualizzazioni negli ultimi 30 giorni.
 
-## What I sound like
+## Come suoniamo
 
-- **Three of my own reels or captions that sound most like me:** (paste them)
-- **On camera I am:** (fast and loud / dry / calm / funny / deadpan)
-- **Words I actually use:**
-- **Words I would never say out loud:**
-- **Do I swear:** (yes / mild / no)
-- **Emoji in captions:** (never / one, rarely / freely)
-- **Face on camera:** (always / sometimes / faceless)
-- **Voiceover or to-camera:**
-- **Pace:** (words per minute, if you have timed yourself reading a script.
-  `beats.py --wpm` uses this. Most people are between 150 and 200.)
+- **Testi che ci rappresentano (dalle copertine):**
+  - "'Sto trainer po' esse fero come po' esse piuma"
+  - "E l'ultima la fai. Anzi, ne fai due"
+  - "POV: il trainer ti ha visto"
+  - "Non sei un numero. Sei tu."
+  - "In palestra ti chiamano per numero?"
+  - "Il primo round è con te stesso."
+  - "All'inizio ti sentirai ridicolo."
+  - "Questa è boxe vera."
+  - "Alle 6:30 si accendono le luci"
+  - "4 cose che pensi di una palestra (e cosa ti rispondiamo noi)"
+  - "Gli altri: un giorno di prova. Da noi: un mese intero"
+- **Tono:** diretto, ironico, un po' da duro ma con affetto. Battute sul
+  trainer che non ti fa sconti. Tocchi di romanesco ("'sto", "po' esse",
+  "fero"). Frasi corte, spesso a due tempi (affermazione, poi colpo).
+- **Persona:** parla la palestra ("noi", "da noi"), dà del tu a chi guarda.
+- **Parole che usiamo:** trainer, incluso, tutto incluso, sala pesi, boxe,
+  round, "non sei un numero", regalo, Nova, supernova/stella (gioco sul nome).
+- **Parole che non diremmo mai:** [DA CONFERMARE]
+- **Parolacce:** [DA CONFERMARE] (finora nessuna)
+- **Emoji nelle didascalie:** poche (la bio ne ha 3) [DA CONFERMARE]
+- **Volto in camera:** spesso. Trainer che parlano a camera, più riprese di
+  allenamento e grafiche con testo grande.
+- **Voce fuori campo o a camera:** entrambe.
+- **Stile grafico:** nero, rosso e verde scuro, scritte grandi in maiuscolo,
+  logo NOVA, stella rossa a quattro punte.
+- **Ritmo (wpm):** [DA CONFERMARE] usare 165 di default.
 
-## My positions
+## Le nostre posizioni
 
-Three to five things I believe that some of my audience does not. These are
-where the good reels come from.
+1. Non sei un numero: da noi il trainer ti conosce e ti segue, ed è incluso.
+2. Una prova vera dura un mese, non un giorno.
+3. Iniziare è imbarazzante per tutti ("all'inizio ti sentirai ridicolo"), ed è normale.
+4. La boxe si fa sul serio ("questa è boxe vera").
+[DA CONFERMARE / aggiungere]
 
-1.
-2.
-3.
+## Cosa ha funzionato (visualizzazioni dei post)
+
+- Parte il Calendario dell'Avvento di Nova: 6.495
+- Secret Black Friday: 5.036
+- Il trainer è incluso, iscrizione gratis: 4.424
+- 'Sto trainer po' esse fero come po' esse piuma: 3.889
+- Perché ti sfondi così in palestra?: ~2.300
+- Nati sotto una buona stella: 2.197
+- Dicembre è in regalo: 2.189
+- Questa è boxe vera: 2.157
+- Media degli altri: circa 800–1.600
+
+In sintesi: funzionano le offerte con un segreto o un regalo, e il trainer
+ironico a camera.
 
 ## Off limits
 
-- **Topics I do not post about:**
-- **Clients, numbers or names I cannot say publicly:**
-- **Claims I am not allowed to make:** (regulated industry, employer policy, NDA)
+- **Argomenti di cui non parliamo:** [DA CONFERMARE]
+- **Clienti, numeri o nomi da non citare:** [DA CONFERMARE]
+- **Affermazioni che non possiamo fare:** mai promettere risultati di
+  dimagrimento o di salute garantiti. Per i prezzi a rate indicare sempre che
+  il pagamento mensile è soggetto ad approvazione della società finanziaria.
 
-## Proof I can use
+## Prove che possiamo usare
 
-Real numbers, outcomes and stories I am happy to put my name on. The skills will
-never invent one, so if this section is empty, every draft comes back with
-`{{your number}}` in it.
+Le skill non inventano mai numeri. Finché qui non c'è niente, gli script
+avranno `{{il tuo numero}}`.
 
--
--
--
+- [DA CONFERMARE: risultati veri di clienti, iscritti, anni di esperienza dei trainer]
 
-## The ask
+## La richiesta finale (CTA)
 
-- **My keyword CTA, if I use one:** (one word, sayable, no spaces)
-- **What the keyword sends them:**
-- **Where my link goes:**
+- **Parole chiave usate:** "Scrivi INFO in DM", "Scrivi REGALO per ricevere i
+  dettagli", "il prezzo te lo diciamo in privato".
+- **Cosa ricevono:** i dettagli dell'offerta in privato.
+- **Dove porta il link:** [DA CONFERMARE: in bio c'è l'indirizzo e la pagina
+  Facebook; WhatsApp? sito?]
