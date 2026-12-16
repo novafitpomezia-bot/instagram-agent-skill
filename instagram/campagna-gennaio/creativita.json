@@ -49,5 +49,13 @@
   "pos": "center 35%",
   "titolo": "Il trainer è incluso.",
   "light": "Non sei un numero."
+ },
+ {
+  "id": "T1-prova",
+  "layout": "foto",
+  "foto": "dario-ambassador-scuro-bn.jpg",
+  "pos": "center 62%",
+  "titolo": "Il trainer è incluso.",
+  "light": "Non sei un numero."
  }
 ]

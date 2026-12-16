@@ -97,6 +97,7 @@ avranno `{{il tuo numero}}`.
   scrivere "olimpico"].
 - Anni di esperienza di Dario: {{numero di anni}} [DA CONFERMARE]
 - Risultati di clienti: nessuno ancora, non inventarli.
+- Primo brand ambassador Nova: il cliente che ha vinto il contest per la maggiore interazione (premio: un mese gratis), annunciato lunedì 21/12/2026. Sarà in alcuni contenuti di gennaio. Nome: [DA CONFERMARE].
 
 ## La richiesta finale (CTA)
 

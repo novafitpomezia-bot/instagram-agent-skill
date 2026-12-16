@@ -12,7 +12,7 @@ Un solo stile per tutto il mese. Si cambiano la foto e le frasi, non il layout.
 
 ## I 3 layout
 1. **Foto:** foto in bianco e nero in alto, barretta rossa, testo sul nero sotto. Va bene per persone e sala.
-2. **Numero:** foto scura a tutto schermo con un numero gigante vuoto (12, 0, 6:30…) e l'accento rosso.
+2. **Numero:** foto scura a tutto schermo con un numero gigante vuoto (12, 0, 6:30…) e l'accento rosso. **Solo con foto senza volti** (sala, attrezzi, ring, Queenax): sulle persone il numero copre le facce.
 3. **Solo grafica:** niente foto, una parola o un numero gigante in grigio scuro sullo sfondo e il testo grande. Serve quando non c'è una foto adatta.
 
 ## Come si fa una creatività nuova
