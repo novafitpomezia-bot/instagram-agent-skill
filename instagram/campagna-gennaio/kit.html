@@ -137,7 +137,7 @@ body{background:#333}
 const c=JSON.parse(decodeURIComponent(location.hash.slice(1)));
 const f=document.getElementById('f');
 f.className='f '+(c.formato==='45'?'s45':'s916')+' '+c.layout+(c.tema?' tema-'+c.tema:'');
-const off=`<div class="off"><div class="p">${c.offerta||'Inizi a gennaio, paghi da febbraio.'}<br><b>24,90 €/mese</b></div>${c.cta?`<div class="cta">${c.cta}</div>`:''}</div>`;
+const off=`<div class="off"><div class="p">${c.offerta||'Inizi a gennaio, paghi da febbraio.'}<br><b>24,90 €/mese · 12 mesi</b></div>${c.cta?`<div class="cta">${c.cta}</div>`:''}</div>`;
 const tit=`<div class="kick">${c.kicker||'Gennaio 2027'}</div><div class="tit">${c.titolo}${c.light?`<span>${c.light}</span>`:''}</div>${c.sub?`<div class="sub">${c.sub}</div>`:''}`;
 const logoNero=(c.tema==='bianco')||(c.tema==='mix'&&c.layout==='foto');
 let h=`<img class="logo" src="${logoNero?'logo-nero.png':'logo-bianco.png'}">`;
