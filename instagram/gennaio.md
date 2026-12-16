@@ -4,8 +4,10 @@ Bozza del 16/12/2026, aggiornata con le risposte del titolare. Le righe **[DA CO
 
 ## 1. In breve
 
-- **Nome di lavoro:** GENNAIO NON CONTA (in alternativa: PRIMA TI MISURIAMO)
-- **Frase guida:** Gennaio non lo paghi. E partiamo dalla tua misura.
+- **Nome di lavoro:** GENNAIO NON LO PAGHI. MA CONTA. (variante ironica: GENNAIO OFFRE LA CASA)
+- **Frase guida:** Gennaio non lo paghi, ma conta eccome: è il mese in cui parti.
+- **Da evitare:** "Gennaio non conta" da solo. Si può leggere come "tanto vale
+  aspettare febbraio".
 - **Offerta (non cambia):** abbonamento annuale (12 mesi) a 24,90 €/mese, più
   il primo mese in regalo: 13 mesi, si inizia a pagare dal secondo.
   L'iscrizione si fa passando in palestra.
@@ -27,7 +29,8 @@ Bozza del 16/12/2026, aggiornata con le risposte del titolare. Le righe **[DA CO
 
 | | Gancio | Perché |
 |---|---|---|
-| **A, consigliato** | **Gennaio non conta.** "Un annuale è di 12 mesi. Gennaio te lo regaliamo e intanto ti misuriamo." | Prende il ragionamento dei 13 mesi e lo trasforma in una frase. Diverso da "Dicembre è in regalo" |
+| **A, consigliato** | **Gennaio non lo paghi. Ma conta.** "Un annuale è di 12 mesi. Gennaio te lo regaliamo, e il primo giorno ti misuriamo." | Dice che è gratis, ma spinge a iniziare subito. Diverso da "Dicembre è in regalo" |
+| A2 | **Gennaio offre la casa.** | Tono romano da bar, ironico. Per reel e storie, non come nome della campagna |
 | B | **Prima ti misuriamo, poi ti alleniamo.** La plicometria come porta d'ingresso | Punta sul servizio. Anytime ha la bilancia Evolt (1,6x): la nostra misura la fa una persona, non una macchina |
 | C | **"Non sei un numero. Però il tuo ti serve."** | Riprende il nostro "Non sei un numero" e lo collega alla misura | Più ricercata, da usare in un reel, non come nome |
 
@@ -48,7 +51,7 @@ Supporto per tutte: "Il primo mese è gratis. Le scuse no." (la formula che togl
 
 ## 4. Messaggi
 
-- **Messaggio principale:** Gennaio non lo paghi, e partiamo dalla tua misura: plicometria, scheda e piano in app.
+- **Messaggio principale:** Gennaio non lo paghi, ma conta: si parte dalla tua misura: plicometria, scheda e piano in app.
 - **Messaggi di supporto:**
   1. Il trainer è incluso: Dario ti segue, non ti dà una scheda e sparisce.
   2. Apriamo alle 6:30, prima del lavoro. "So' stanco" non vale.
@@ -62,7 +65,7 @@ Supporto per tutte: "Il primo mese è gratis. Le scuse no." (la formula che togl
 | Periodo | Fase | Budget al giorno | Totale circa |
 |---|---|---|---|
 | 1–6 gen | Riscaldamento: si usano i contenuti già pronti | 5–7 € | ~35 € |
-| 7–11 gen | Lancio "Gennaio non conta" | 15 € | ~75 € |
+| 7–11 gen | Lancio "Gennaio non lo paghi. Ma conta." | 15 € | ~75 € |
 | 12–25 gen | Picco: le 2 settimane centrali | 20 € | ~280 € |
 | 26–31 gen | Chiusura: "ultimi giorni" | 12 € | ~70 € |
 | | **Totale** | | **~460 €** |
@@ -83,7 +86,7 @@ Versione leggera: circa 300 € (10 €/giorno nel picco).
 | Settimana | Contenuti (reel / storie) | Sponsorizzate | Note |
 |---|---|---|---|
 | 1–6 gen | Contenuti già pronti. Storie: "dal 7 cambia qualcosa" | 5–7 €/g | **Giornata di riprese subito dopo la Befana** |
-| 7–11 gen | Reel 1: "Dopo il lavoro so' stanco" (scenetta con Dario). Reel 2: "Gennaio non conta", Dario spiega la plicometria e il piano in app. Storie ogni giorno con sondaggi | 15 €/g, reel 1 e 2 | Lancio |
+| 7–11 gen | Reel 1: "Dopo il lavoro so' stanco" (scenetta con Dario). Reel 2: "Gennaio non lo paghi. Ma conta.", Dario spiega la plicometria e il piano in app. Storie ogni giorno con sondaggi | 15 €/g, reel 1 e 2 | Lancio |
 | 12–18 gen | Reel 3: "POV: hai detto a Dario che oggi fai leggero". Reel 4: boxe con Claudio, "Hai 40 anni e non hai mai tirato un pugno?" | 20 €/g, reel 1, 3, 4 | |
 | 19–25 gen | Reel 5: "A gennaio non ti serve la motivazione". Reel 6: il Queenax, cosa non ha nessuno. Storie con i nuovi iscritti (solo con il loro permesso) | 20 €/g, i migliori 3 | Lasciare 1 spazio libero per contenuti del momento |
 | 26–31 gen | Reel 7: la seconda misura di fine mese di un iscritto (solo con il suo permesso e numeri veri), oppure "il prezzo non lo scriviamo, scrivi INFO" | 12 €/g | Niente "ultimi giorni" finché la scadenza non è decisa |
