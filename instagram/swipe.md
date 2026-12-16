@@ -80,3 +80,9 @@ su schemi che si ripetono in più profili, non sui singoli picchi.
 - Gennaio porta circa il 10-12% delle iscrizioni dell'anno, ma molti iscritti di gennaio mollano entro febbraio. Il punto forte è "ti seguiamo il primo mese" (plicometria, programma, Dario), non lo sconto.
 - Colori: nessuna fonte seria dice che gennaio vada fatto celeste o bianco. Quindi restiamo sul nero Nova, ma con la foto vera al posto dei blocchi grafici del Black Friday.
 - Direzioni proposte: instagram/direzioni-gennaio-2.png (C foto a colori, D foto b/n divisa, E "12+1" su foto b/n).
+
+## MaxiFit = competitor diretto (nota del titolare, dic 2026)
+- Hanno aperto poco prima di noi. L'avvio è stato difficile, ma ora sembra che facciano numeri.
+- Fanno una campagna molto aggressiva, sia di sponsorizzate sia di prezzo, e così costringono gli altri ad andargli dietro.
+- Le loro foto sono pulite, fatte probabilmente con un fotografo e luci giuste, e la figura si staglia sullo sfondo. È lo stile che vogliamo anche noi per le foto di gennaio.
+- Noi non li inseguiamo sul prezzo: puntiamo su trainer incluso, Queenax, ring e primo mese seguito.
