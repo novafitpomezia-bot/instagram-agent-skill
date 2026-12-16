@@ -74,3 +74,9 @@ su schemi che si ripetono in più profili, non sui singoli picchi.
    "A gennaio non ti serve la motivazione. Ti serve uno che si accorge se non vieni."
 5. **Offerta segreta di gennaio** (formula: il nostro Secret Black Friday)
    "Il prezzo di gennaio non lo scriviamo. Scrivi INFO."
+
+## Benchmark gennaio (web, dic 2026)
+- Cliché da evitare: "anno nuovo, nuovo te", frasi motivazionali, buoni propositi, calendari/countdown. Chi si è distinto (Gymbox UK, The Gym Group UK) li ha presi in giro o li ha ignorati.
+- Gennaio porta circa il 10-12% delle iscrizioni dell'anno, ma molti iscritti di gennaio mollano entro febbraio. Il punto forte è "ti seguiamo il primo mese" (plicometria, programma, Dario), non lo sconto.
+- Colori: nessuna fonte seria dice che gennaio vada fatto celeste o bianco. Quindi restiamo sul nero Nova, ma con la foto vera al posto dei blocchi grafici del Black Friday.
+- Direzioni proposte: instagram/direzioni-gennaio-2.png (C foto a colori, D foto b/n divisa, E "12+1" su foto b/n).
