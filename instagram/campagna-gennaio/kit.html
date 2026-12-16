@@ -108,9 +108,10 @@ body{background:#333}
 .fascia .tx .tit{font-size:var(--ts,58px);margin-top:12px}
 .fascia .logo{top:calc(var(--h) + 54px);left:auto;right:var(--m);height:50px;filter:drop-shadow(0 3px 6px rgba(0,0,0,.8))}
 .fascia .off{z-index:3}
-.fascia .off .p b{display:inline-block;font-size:46px;line-height:1.15;margin-top:4px}
-.fascia .off .cta{background:#E30613;border-color:#E30613;color:#fff;font-size:34px;padding:22px 38px}
-.fascia .off .cta i{color:#fff}
+/* regole dalla review (valgono per tutti i layout): prezzo grande, pulsante rosso pieno */
+.off .p b{display:inline-block;font-size:46px;line-height:1.15;margin-top:4px}
+.off .cta{background:#E30613;border-color:#E30613;color:#fff;font-size:34px;padding:22px 38px}
+.off .cta i{color:#fff}
 .s45.fascia .off{bottom:56px}
 .copertina .ph{top:0;bottom:0;height:auto}
 .copertina .band{top:var(--bt);bottom:0;height:auto}
@@ -119,6 +120,17 @@ body{background:#333}
 .copertina .tx .tit{font-size:96px}
 .copertina .kick{font:800 36px Montserrat;letter-spacing:.14em;color:#fff}
 .copertina .logo{top:calc(var(--bt) + 56px);right:var(--m);left:auto;height:44px}
+/* ===== LAYOUT 5: SFUMA (foto a tutto schermo che scende nel nero) ===== */
+.sfuma .ph{inset:0}
+.sfuma .fade{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(10,10,10,.25) 0%,rgba(10,10,10,0) 14%,rgba(10,10,10,0) var(--fs,42%),rgba(10,10,10,.85) calc(var(--fs,42%) + 18%),#0A0A0A calc(var(--fs,42%) + 30%))}
+.sfuma .tx{position:absolute;left:var(--m);right:var(--m);bottom:calc(var(--bot) + 150px);z-index:3}
+.sfuma .tx .tit{font-size:var(--ts,72px)}
+.sfuma .tx .bar{width:120px;height:8px;margin-bottom:26px}
+.sfuma .logo{z-index:5;filter:drop-shadow(0 2px 8px rgba(0,0,0,.7))}
+.s45.sfuma .off{bottom:56px}.s45.sfuma .tx{bottom:200px}
+.numero .off{z-index:5}
+.numero.s45 .ph{filter:brightness(.42) saturate(.9)}
+.numero::before{content:"";position:absolute;inset:0;z-index:1;background:radial-gradient(ellipse 75% 32% at 50% 44%,rgba(5,5,5,.75),rgba(5,5,5,0) 100%),linear-gradient(180deg,rgba(5,5,5,0) 55%,rgba(5,5,5,.92) 82%)}.s45.numero .off{bottom:56px}
 </style></head><body>
 <div id="f"></div>
 <script>
@@ -132,6 +144,8 @@ let h=`<img class="logo" src="${logoNero?'logo-nero.png':'logo-bianco.png'}">`;
 if(c.layout==='fascia'){const H=c.formato==='45'?1350:1920;f.style.setProperty('--h',Math.round(H*(c.quota||.667))+'px');if(c.ts)f.style.setProperty('--ts',c.ts+'px');
  if(c.copertina){f.classList.add('copertina');f.style.setProperty('--bt',(c.bt||1180)+'px');f.style.setProperty('--bh',(c.bh||500)+'px');}
  h+=`<div class="ph" style="background-image:url(foto/${c.foto});background-position:${c.pos||'center'}"></div><div class="band"></div><div class="bar"></div><div class="tx">${c.kicker?`<div class="kick">${c.kicker}</div>`:''}<div class="tit">${c.titolo}${c.light?`<span>${c.light}</span>`:''}</div></div>`;}
+if(c.layout==='sfuma'){if(c.fs)f.style.setProperty('--fs',c.fs);if(c.ts)f.style.setProperty('--ts',c.ts+'px');
+ h+=`<div class="ph" style="background-image:url(foto/${c.foto});background-position:${c.pos||'center'}"></div><div class="fade"></div><div class="tx"><div class="bar"></div>${c.kicker?`<div class="kick">${c.kicker}</div>`:''}<div class="tit">${c.titolo}${c.light?`<span>${c.light}</span>`:''}</div></div>`;}
 if(c.layout==='foto') h+=`<div class="ph" style="background-image:url(foto/${c.foto});background-position:${c.pos||'center'}"></div><div class="bar"></div><div class="tx">${tit}</div>`;
 if(c.layout==='numero') h+=`<div class="ph" style="background-image:url(foto/${c.foto});background-position:${c.pos||'center'}"></div><div class="cen"><div class="big"><span class="n">${c.numero}</span>${c.rosso?`<sup>${c.rosso}</sup>`:''}</div><div class="tit">${c.titolo}</div>${c.sub?`<div class="sub">${c.sub}</div>`:''}</div>`;
 if(c.layout==='grafica') h+=`<div class="big"><span class="n">${c.numero||''}</span></div><div class="tx"><div class="bar"></div>${tit}${c.prezzo?`<div class="price">${c.prezzo}</div>`:''}</div>`;
