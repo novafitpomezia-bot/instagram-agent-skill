@@ -79,6 +79,33 @@ le sponsorizzate: stesso testo, apertura diversa.
 Si fanno durante la giornata 1: Dario con la pinza, l'app sul telefono, Dario
 che indica, Dario a braccia conserte.
 
+### Foto per le grafiche (giorno 1, 20 minuti, con l'iPhone)
+- **Impostazioni:**
+  - App Fotocamera, modalità **Ritratto**, zoom 2x se c'è (sui modelli Pro).
+  - Flash spento.
+  - Stile fotografico "Standard", non "Caldo".
+- **Messa a fuoco:** tieni il dito sul viso finché compare "Blocco AE/AF", poi abbassa un po' il sole per non bruciare i bianchi.
+- **Distanze:**
+  - Persona a 1,5-2,5 m dal telefono e ad almeno 2-3 m dal fondo.
+  - Telefono all'altezza del petto, non dall'alto.
+- **Luce:** pannello LED impostato su luce neutra (5600 K, non calda), a 45° di lato, appena più in alto del viso, a 1-1,5 m.
+- **Set:**
+  - Maglietta Nova.
+  - Una persona per foto, a mezzo busto o intera.
+  - Fondo: parete con gli specchi neri o zona LED a soffitto.
+  - Niente neon sopra la testa nell'inquadratura.
+- **Scatto:** a raffica nel momento di sforzo, più qualche scatto con lo sguardo in camera.
+- **Dopo:**
+  - In Modifica, porta lo sfocato (il numero "f") a circa **f/2.8-4**. Più basso fa l'effetto ritaglio.
+  - Le foto vanno caricate nel Drive. La luce la sistema Claude, uguale per tutte.
+- **Chi e cosa:**
+  - Dario a mezzo busto
+  - Dario con un cliente
+  - Claudio al ring
+  - Queenax
+  - un cliente uomo 35-50 anni
+  - la sala vuota con i LED
+
 ## Sponsorizzate: quali reel e quando
 
 | Periodo | Budget al giorno | Reel sponsorizzati |
