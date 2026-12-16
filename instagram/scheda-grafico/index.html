@@ -105,7 +105,7 @@ button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
  <div class="wrap">
   <h2>Cosa c'è sempre, in ogni creatività</h2>
   <div class="must" id="must"></div>
-  <p style="margin-top:16px">Stile: quello della campagna di Natale. Nero, rosso Nova e verde scuro, titoli condensati e grandi, foto vere della palestra. La linea tratteggiata nel modello sopra è la <strong>zona sicura</strong>: tutto il testo va lì dentro.</p>
+  <p style="margin-top:16px">Stile: il kit di gennaio (cartella campagna-gennaio). Fondo nero #0A0A0A, testo bianco, il rosso Nova #E30613 solo come accento (barretta o "+1"). Foto vere della palestra in bianco e nero, rilavorate: meno gialle e più nitide. Titoli in Montserrat, con una riga in grassetto e una sottile. Niente blocchi rossi pieni e niente maiuscolo dappertutto: quelli erano il Black Friday. La linea tratteggiata nel modello sopra è la <strong>zona sicura</strong>: tutto il testo va lì dentro.</p>
  </div>
 </section>
 
@@ -177,7 +177,7 @@ const must=[
 document.getElementById('must').innerHTML=must.map(m=>`<div><b>${esc(m[0])}</b><span>${esc(m[1])}</span></div>`).join('');
 const cr=[
  ['A1','Grafica fissa','IL PRIMO MESE È NOSTRO. I PROSSIMI 12 SONO TUOI.','Foto della sala Nova con le luci accese.','È la creatività principale: la stessa immagine fa da copertina del profilo.'],
- ['A2','Grafica fissa','INIZI A GENNAIO, PAGHI DA FEBBRAIO.','Logo grande e prezzo in evidenza, fondo nero o verde scuro.','È la più semplice e diretta: l\'offerta e basta.'],
+ ['A2','Grafica fissa','INIZI A GENNAIO, PAGHI DA FEBBRAIO.','Layout \"solo grafica\": GEN gigante vuoto sullo sfondo, fondo nero.','È la più semplice e diretta: l\'offerta e basta.'],
  ['A3','Animazione 6–8 s','GENNAIO LO PAGHIAMO NOI.','Tre schermate di circa 2 secondi: sala → pinza della plicometria → app sul telefono.','Testi in sequenza: "Plicometria" · "Scheda in app" · "Trainer incluso".'],
  ['A4','Animazione 6–8 s','DOPO IL LAVORO SEI STANCO?','Le luci della sala che si accendono (dal vostro reel "Alle 6:30").','Seconda frase: "Apriamo alle 6:30."'],
  ['A5','Clip vera 8–10 s','IL PRIMO MESE È NOSTRO. I PROSSIMI 12 SONO TUOI.','Dario che lo dice in camera, girato il 7 gennaio.','Si aggiungono solo il logo, i sottotitoli grandi, il prezzo e "Scrivici INFO". Consegna l\'8 gennaio.'],

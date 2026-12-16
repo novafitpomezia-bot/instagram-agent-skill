@@ -1,0 +1,53 @@
+[
+ {
+  "id": "A1",
+  "layout": "foto",
+  "foto": "sala-led-bn.jpg",
+  "pos": "center 40%",
+  "titolo": "Il primo mese è nostro.",
+  "light": "I prossimi 12 sono tuoi."
+ },
+ {
+  "id": "A2",
+  "layout": "grafica",
+  "numero": "GEN",
+  "titolo": "Inizi a gennaio.",
+  "light": "Paghi da febbraio.",
+  "offerta": "Il 13° mese te lo regaliamo."
+ },
+ {
+  "id": "A3",
+  "layout": "numero",
+  "foto": "sala-led-bn.jpg",
+  "pos": "center 30%",
+  "numero": "0",
+  "rosso": "€",
+  "titolo": "Gennaio lo paghiamo noi.",
+  "sub": "Plicometria · scheda in app · trainer incluso"
+ },
+ {
+  "id": "A4",
+  "layout": "grafica",
+  "numero": "6:30",
+  "kicker": "Prima del lavoro",
+  "titolo": "Dopo il lavoro sei stanco?",
+  "light": "Apriamo alle 6:30."
+ },
+ {
+  "id": "A5-finale",
+  "layout": "numero",
+  "foto": "dario-panca-bn.jpg",
+  "pos": "center 40%",
+  "numero": "12",
+  "rosso": "+1",
+  "titolo": "Il primo mese è nostro."
+ },
+ {
+  "id": "A6",
+  "layout": "foto",
+  "foto": "dario-panca-bn.jpg",
+  "pos": "center 35%",
+  "titolo": "Il trainer è incluso.",
+  "light": "Non sei un numero."
+ }
+]

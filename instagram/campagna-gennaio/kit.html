@@ -1,0 +1,60 @@
+<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><title>Kit Gennaio Nova</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800;900&display=swap" rel="stylesheet">
+<style>
+/* ===== REGOLE FISSE DELLA CAMPAGNA ===== */
+:root{--nero:#0A0A0A;--bianco:#FFFFFF;--rosso:#E30613;--grigio:#A6A6A6;--m:80px}
+*{box-sizing:border-box;margin:0}
+body{background:#333}
+.f{position:relative;width:1080px;overflow:hidden;background:var(--nero);color:var(--bianco);font-family:Montserrat,sans-serif}
+.s916{height:1920px;--top:300px;--bot:400px}   /* zone sicure 9:16 */
+.s45{height:1350px;--top:80px;--bot:80px}
+.logo{position:absolute;left:var(--m);top:var(--top);height:44px;z-index:5}
+.kick{font:600 26px Montserrat;letter-spacing:.24em;color:var(--grigio);text-transform:uppercase}
+.tit{font:800 92px/1 Montserrat;letter-spacing:-.035em;margin-top:22px}
+.tit span{font-weight:300;display:block}
+.sub{font:400 34px/1.35 Montserrat;color:#ddd;margin-top:28px}
+.bar{width:220px;height:12px;background:var(--rosso)}
+.off{position:absolute;left:var(--m);right:var(--m);bottom:var(--bot);display:flex;align-items:center;justify-content:space-between;gap:24px;z-index:5}
+.off .p{font:600 30px/1.3 Montserrat}
+.off .p b{font-weight:800}
+.off .cta{flex:none;border:3px solid var(--bianco);border-radius:99px;padding:16px 30px;font:800 28px Montserrat;letter-spacing:.04em}
+.off .cta i{font-style:normal;color:var(--rosso)}
+.ph{position:absolute;left:0;right:0;background-size:cover;background-position:center}
+/* ===== LAYOUT 1: FOTO (D) ===== */
+.foto .ph{top:0;height:var(--h)}
+.foto .bar{position:absolute;left:0;top:var(--h)}
+.foto .tx{position:absolute;left:var(--m);right:var(--m);top:calc(var(--h) + 70px)}
+.s916.foto{--h:900px}.s916.foto .tit{font-size:84px}.s45.foto{--h:640px}
+.s45.foto .tit{font-size:76px}.s45.foto .tx{top:calc(var(--h) + 56px)}
+.foto .logo{top:calc(var(--h) + 66px);height:34px;left:auto;right:var(--m)}
+.s45.foto .logo{top:calc(var(--h) + 52px)}
+/* ===== LAYOUT 2: NUMERO (E) ===== */
+.numero .ph{inset:0;filter:brightness(.38)}
+.numero .big,.grafica .big{font:900 var(--bs,520px)/.9 Montserrat;letter-spacing:-.06em;color:transparent;-webkit-text-stroke:6px var(--bianco);white-space:nowrap}
+.numero .big sup{font-size:.32em;color:var(--rosso);-webkit-text-stroke:0;letter-spacing:0;vertical-align:top;position:relative;top:.25em;margin-left:.16em}
+.numero .cen{position:absolute;left:var(--m);right:var(--m);top:var(--ct);text-align:center;display:flex;flex-direction:column;align-items:center}
+.s916.numero{--ct:470px}.s45.numero{--ct:200px;--bs:420px}
+.numero .logo{left:50%;transform:translateX(-50%)}
+.numero .tit{font-size:84px;margin-top:40px}.s45.numero .tit{font-size:64px;margin-top:26px}
+.numero .sub{margin-top:18px}
+/* ===== LAYOUT 3: SOLO GRAFICA ===== */
+.grafica .big{position:absolute;right:-60px;top:var(--gt);-webkit-text-stroke:4px #2B2B2B;font-size:var(--bs,620px)}
+.s916.grafica{--gt:420px}.s45.grafica{--gt:120px;--bs:520px}
+.grafica .tx{position:absolute;left:var(--m);right:var(--m);bottom:calc(var(--bot) + 190px)}
+.grafica .bar{margin-bottom:44px}
+.grafica .tit{font-size:104px}.s45.grafica .tit{font-size:84px}
+.grafica .price{font:800 64px Montserrat;margin-top:30px}.grafica .price small{font:300 34px Montserrat}
+</style></head><body>
+<div id="f"></div>
+<script>
+const c=JSON.parse(decodeURIComponent(location.hash.slice(1)));
+const f=document.getElementById('f');
+f.className='f '+(c.formato==='45'?'s45':'s916')+' '+c.layout;
+const off=`<div class="off"><div class="p">${c.offerta||'Inizi a gennaio, paghi da febbraio.'}<br><b>24,90 €/mese</b></div><div class="cta">Scrivici <i>INFO</i></div></div>`;
+const tit=`<div class="kick">${c.kicker||'Gennaio 2027'}</div><div class="tit">${c.titolo}${c.light?`<span>${c.light}</span>`:''}</div>${c.sub?`<div class="sub">${c.sub}</div>`:''}`;
+let h='<img class="logo" src="logo-bianco.png">';
+if(c.layout==='foto') h+=`<div class="ph" style="background-image:url(foto/${c.foto});background-position:${c.pos||'center'}"></div><div class="bar"></div><div class="tx">${tit}</div>`;
+if(c.layout==='numero') h+=`<div class="ph" style="background-image:url(foto/${c.foto});background-position:${c.pos||'center'}"></div><div class="cen"><div class="big">${c.numero}${c.rosso?`<sup>${c.rosso}</sup>`:''}</div><div class="tit">${c.titolo}</div>${c.sub?`<div class="sub">${c.sub}</div>`:''}</div>`;
+if(c.layout==='grafica') h+=`<div class="big">${c.numero||''}</div><div class="tx"><div class="bar"></div>${tit}${c.prezzo?`<div class="price">${c.prezzo}</div>`:''}</div>`;
+f.innerHTML=h+(c.noOff?'':off);
+</script></body></html>
