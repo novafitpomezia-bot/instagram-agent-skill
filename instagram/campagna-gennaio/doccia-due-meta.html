@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="it"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+#f{position:relative;width:1080px;overflow:hidden;background:#0A0A0A;font-family:Montserrat}
+.s45{height:1350px;--t:64px;--p:940px;--b:1210px;--end:1210px;--sy:0px;--img:-215px}
+.s916{height:1920px;--t:285px;--p:900px;--b:1135px;--end:1920px;--sy:215px;--img:0px}
+.h{position:absolute;top:0;width:540px;height:var(--end);overflow:hidden}
+.l{left:0;background:#fff;color:#0A0A0A}.r{left:540px;color:#fff}
+.r .ph{position:absolute;left:0;top:var(--img);width:540px}
+.r .sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,.6) 0,rgba(10,10,10,.42) calc(var(--t) + 60px),rgba(10,10,10,0) calc(var(--t) + 140px),rgba(10,10,10,0) calc(var(--p) - 190px),rgba(10,10,10,.9) calc(var(--p) - 10px),#0A0A0A calc(var(--p) + 220px))}
+.t{position:absolute;top:var(--t);left:56px;font:800 66px/1 Montserrat;letter-spacing:-.04em;white-space:nowrap}
+.r .t{font-weight:300}
+svg{position:absolute;left:0;top:var(--sy)}
+.p{position:absolute;top:var(--p);left:56px}
+.n{font:800 124px/1 Montserrat;letter-spacing:-.06em;white-space:nowrap}
+.n small{font:600 27px Montserrat;letter-spacing:0;margin-left:8px}
+.d{font:600 33px/1.22 Montserrat;margin-top:12px}
+.b{position:absolute;top:var(--b);left:0;width:1080px;background:#0A0A0A;height:140px;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 56px}
+.s916 .b{height:112px;background:none}.s916 .b img.wh{display:none}
+.s916 .r{background:#0A0A0A}.s916 .b p{position:absolute;left:596px;text-align:left}
+.b img{height:60px}.b img.bk{display:none}.s916 .b img.bk{display:block}.b p{font:400 25px/1.35 Montserrat;text-align:right}
+</style></head><body><div id="f">
+<div class="h l"><svg width="540" height="920" viewBox="0 0 540 920" id="s"></svg><div class="t">Con la doccia</div>
+<div class="p"><div class="n">24,90<small>€/mese</small></div><div class="d">Con spogliatoio<br>e doccia</div></div></div>
+<div class="h r"><img class="ph" src="foto/ragazzo-0541.jpg"><div class="sh"></div><div class="t">o senza?</div>
+<div class="p"><div class="n">19,90<small>€/mese</small></div><div class="d">La doccia<br>la fai a casa</div></div></div>
+<div class="b"><img class="wh" src="logo-bianco.png"><img class="bk" src="logo-nero.png"><p>Abbonamento 12 mesi.<br>19,90 € per i nuovi iscritti.</p></div></div>
+<script>
+const k=location.hash.slice(1);f.className=k;
+let o='<path d="M540 262H300a30 30 0 0 0-30 30v40" fill="none" stroke="#0A0A0A" stroke-width="26"/><path d="M130 398a140 72 0 0 1 280 0z" fill="#0A0A0A"/><rect x="118" y="398" width="304" height="20" rx="10" fill="#0A0A0A"/>';
+const end=k=='s45'?890:650;
+for(let i=0;i<9;i++){const x=142+i*32,X=x+(x-270)*.35;let a=440+(i*37%50);let j=0;
+ while(a<end){const L=[62,30,84,44][(i+j)%4],z=Math.min(a+L,end);const q=y=>x+(X-x)*(y-430)/(end-430);
+ if(z-a>14)o+=`<line x1="${q(a)}" y1="${a}" x2="${q(z)}" y2="${z}" stroke="${i==5&&j==1?'#E30613':'#0A0A0A'}" stroke-width="8" stroke-linecap="round"/>`;a=z+30;j++}}
+s.innerHTML=o</script></body></html>
