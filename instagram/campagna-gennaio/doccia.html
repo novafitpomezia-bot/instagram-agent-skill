@@ -1,0 +1,25 @@
+<!DOCTYPE html><html lang="it"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+#f{position:relative;width:1080px;overflow:hidden;background:#0A0A0A;color:#fff;font-family:Montserrat}
+.s45{height:1350px;--h:750px}.s916{height:1920px;--h:770px}
+.ph{position:absolute;top:0;left:0;right:0;height:var(--h);background:url(foto/panca-D.jpg) center -60px/1080px auto}
+.s916 .ph{background-position:center -60px}
+.floor{display:none}.s916 .floor{display:block;position:absolute;left:0;right:0;bottom:0;height:620px;background:linear-gradient(180deg,#0A0A0A 0%,rgba(10,10,10,.62) 60%,rgba(10,10,10,.8) 100%),url(foto/sala-D.jpg) center bottom/cover}
+.bar{position:absolute;left:0;top:calc(var(--h) - 6px);width:220px;height:12px;background:#E30613}
+.logo{position:absolute;right:80px;top:calc(var(--h) + 58px);height:56px}
+.tx{position:absolute;left:80px;right:80px;top:calc(var(--h) + 50px)}
+.t{font:800 72px/1.02 Montserrat;letter-spacing:-.035em}.t span{display:block;font-weight:300}
+.pr{display:grid;grid-template-columns:1fr 1fr;margin-top:44px}
+.pr>div+div{border-left:2px solid #4a4a4a;padding-left:48px}
+.n{font:800 104px/1 Montserrat;letter-spacing:-.05em;white-space:nowrap}
+.n small{font:600 32px Montserrat;letter-spacing:0;margin-left:10px}
+.d{font:600 33px/1.25 Montserrat;margin-top:14px}
+.note{font:400 27px/1.35 Montserrat;color:#c8c8c8;margin-top:40px}
+</style></head><body><div id="f"><div class="floor"></div><div class="ph"></div><div class="bar"></div><img class="logo" src="logo-bianco.png">
+<div class="tx"><div class="t">Con la doccia<span>o senza?</span></div>
+<div class="pr"><div><div class="n">24,90<small>€/mese</small></div><div class="d">Con spogliatoio<br>e doccia</div></div>
+<div><div class="n">19,90<small>€/mese</small></div><div class="d">La doccia<br>la fai a casa</div></div></div>
+<div class="note">Abbonamento 12 mesi. 19,90 € per i nuovi iscritti.</div></div></div>
+<script>document.getElementById('f').className=location.hash.slice(1)</script></body></html>
